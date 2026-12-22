@@ -63,6 +63,6 @@ Reports page: statistical, detailed and managerial reports, each exportable to C
   appointments within 90 days between 08:00 and 17:00 with at most 3 donors per slot, one scheduled appointment per donor.
 
 ## 7. Demo
-  [https://drive.google.com/file/d/1L-Up8o3QXgCgLtIqWIu2Ic6qnwKz3_TA/view?usp=sharing
-](url)
+  [ Demo
+]([url](https://drive.google.com/file/d/1L-Up8o3QXgCgLtIqWIu2Ic6qnwKz3_TA/view?usp=sharing))
 

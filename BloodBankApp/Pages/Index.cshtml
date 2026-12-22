@@ -1,0 +1,43 @@
+@page "/"
+@model IndexModel
+@{
+    ViewData["Title"] = "Sign in";
+}
+  <div id="auth" class="auth hidden">
+    <section class="auth-brand">
+      <div>
+        <h1>Blood Bank Network</h1>
+        <p>One place for donors, hospitals and blood bank staff: appointments, tested stock and requests, kept in step.</p>
+      </div>
+      <div class="auth-shelf" id="authShelf" aria-hidden="true"></div>
+    </section>
+    <section class="auth-panel">
+      <div class="tabs" role="tablist">
+        <button class="tab" role="tab" data-tab="login" aria-selected="true">Sign in</button>
+        <button class="tab" role="tab" data-tab="donor" aria-selected="false">Donor sign-up</button>
+        <button class="tab" role="tab" data-tab="hospital" aria-selected="false">Hospital sign-up</button>
+      </div>
+      <div id="authForm"></div>
+      <p class="auth-note" id="authNote"></p>
+    </section>
+  </div>
+
+  
+  <div id="shell" class="shell hidden">
+    <aside class="side" id="side">
+      <div class="brand">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f0c75e" d="M12 2C9 7 5 10.5 5 15a7 7 0 0014 0c0-4.500-4-8-7-13z"/></svg>
+        Blood Bank Network
+      </div>
+      <nav class="nav" id="nav" aria-label="Main"></nav>
+      <div class="me">
+        <strong id="meName"></strong>
+        <span id="meRole" class="muted"></span><br>
+        <button class="btn small" id="logoutBtn">Sign out</button>
+      </div>
+    </aside>
+    <main class="main">
+      <button class="btn menu-btn" id="menuBtn" aria-label="Open menu">Menu</button>
+      <div id="view"></div>
+    </main>
+  </div>
